@@ -99,3 +99,11 @@ With mock data (1-10 updates every 30ms):
 - **Reduction**: ~65% fewer renders
 
 Tested on iOS Simulator (iPhone 14 Pro) with 40 visible rows and 20 bids/asks streaming.
+
+## Questions
+
+Pour toute question ou clarification, contactez : **yhanis@huntlab.fr**
+
+---
+
+**Bon courage ! 🚀**
